@@ -1,0 +1,39 @@
+# Bangla.design Development Environment Variables
+# Copy this file to .dev.vars and fill in your actual values
+
+# AI Provider API Keys
+GOOGLE_AI_STUDIO_API_KEY="your-gemini-api-key-here"
+ANTHROPIC_API_KEY="optional-claude-api-key"
+OPENAI_API_KEY="optional-openai-api-key"
+
+# Security & Authentication
+JWT_SECRET="generate-with-openssl-rand-hex-32"
+WEBHOOK_SECRET="generate-with-openssl-rand-hex-32"
+SECRETS_ENCRYPTION_KEY="generate-with-openssl-rand-hex-32"
+
+# Application Configuration
+ALLOWED_EMAIL="your@email.com"
+CUSTOM_DOMAIN="bangla.design"
+ENABLE_PUBLIC_SIGNUP="false"
+
+# Cloudflare AI Gateway (Optional)
+CLOUDFLARE_AI_GATEWAY_TOKEN="optional-ai-gateway-token"
+CLOUDFLARE_ACCOUNT_ID="your-cloudflare-account-id"
+
+# OAuth Providers (Optional - for social login)
+GOOGLE_CLIENT_ID="optional-google-oauth-client-id"
+GOOGLE_CLIENT_SECRET="optional-google-oauth-secret"
+GITHUB_CLIENT_ID="optional-github-oauth-client-id"
+GITHUB_CLIENT_SECRET="optional-github-oauth-secret"
+
+# GitHub Export (Optional)
+GITHUB_EXPORTER_CLIENT_ID="optional-github-exporter-client-id"
+GITHUB_EXPORTER_CLIENT_SECRET="optional-github-exporter-secret"
+
+# Container Configuration
+SANDBOX_INSTANCE_TYPE="standard-3"
+MAX_SANDBOX_INSTANCES="10"
+
+# Bangladesh-specific (Future features)
+BKASH_APP_KEY="optional-bkash-api-key"
+NAGAD_MERCHANT_ID="optional-nagad-merchant-id"
